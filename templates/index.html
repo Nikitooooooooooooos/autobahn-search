@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUTOBAHN — смысловой поиск автомобилей</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="wordmark" href="#catalog" data-tab="catalog"><span class="mark">A<span></span></span>AUTOBAHN<small> / SEARCH</small></a>
+    <nav aria-label="Разделы"><button type="button" class="nav-link active" data-tab="catalog">Каталог</button><button type="button" class="nav-link" data-tab="lab">Эксперимент</button></nav>
+    <span class="connection"><i></i><span id="connection-text">Подключение</span></span>
+  </div>
+</header>
+<main>
+<section id="catalog">
+  <div class="hero">
+    <div class="hero-image"></div>
+    <div class="hero-content">
+      <div class="eyebrow">НЕМЕЦКАЯ АВТОМОБИЛЬНАЯ ИСТОРИЯ</div>
+      <h1>Не ищи слова.<br>Ищи <em>смысл.</em></h1>
+      <p>От раллийных легенд до современных гиперкаров. Найди автомобиль по описанию, а не только по названию.</p>
+      <div class="hero-metrics"><span><strong id="total-count">200</strong> автомобилей</span><span><strong>6</strong> марок</span><span><strong>384</strong> координаты</span></div>
+    </div>
+    <div class="hero-caption"><span>AUDI RS7 C8</span><a href="https://commons.wikimedia.org/wiki/File:Audi_RS_7_Sportback_(C8)_%E2%80%93_f_06082021.jpg" target="_blank" rel="noopener">© M 93 / CC BY-SA 3.0 DE ↗</a></div>
+  </div>
+  <div class="workspace">
+    <form id="search-form">
+      <div class="search-panel">
+        <label for="q">Поиск на естественном языке</label>
+        <div class="search-row"><span class="search-icon" aria-hidden="true">⌕</span><input id="q" name="q" placeholder="Например, раллийная легенда с полным приводом..." maxlength="500" autocomplete="off"><button type="submit" class="primary" id="search-button">Найти <span>→</span></button></div>
+        <div class="suggestions"><button type="button" data-query="раллийная легенда">Раллийная легенда</button><button type="button" data-query="мощный спортивный седан">Спортивный седан</button><button type="button" data-query="классическое заднеприводное купе">Классическое купе</button><button type="button" data-query="электрический семейный автомобиль">Электромобиль для семьи</button></div>
+      </div>
+      <div class="filter-layout">
+        <aside class="filters">
+          <div class="section-head"><h2>Фильтры</h2><button class="text-btn" type="button" id="reset">Сбросить</button></div>
+          <label>Марка<select name="brand" id="brand"><option value="">Все марки</option></select></label>
+          <label>Кузов<select name="body" id="body"><option value="">Все типы</option></select></label>
+          <label>Топливо<select name="fuel" id="fuel"><option value="">Любое</option></select></label>
+          <label>Привод<select name="drive" id="drive"><option value="">Любой</option></select></label>
+          <label>Мощность, л.с.</label><div class="range"><input name="min_hp" id="min_hp" aria-label="Мощность от" type="number" min="1" max="3000" placeholder="От"><input name="max_hp" id="max_hp" aria-label="Мощность до" type="number" min="1" max="3000" placeholder="До"></div>
+          <label>Максимальная скорость, км/ч<input name="min_speed" type="number" min="50" max="500" placeholder="Не ниже"></label>
+          <label>Разгон 0–100, с<input name="max_accel" type="number" min="0.1" max="100" step="0.1" placeholder="Не больше"></label>
+          <label>Разгон 0–200, с<input name="max_accel200" type="number" min="0.1" max="300" step="0.1" placeholder="Не больше"></label>
+          <label>Год начала выпуска</label><div class="range"><input name="year_from" id="year_from" aria-label="Год от" type="number" min="1880" max="2100" placeholder="От"><input name="year_to" id="year_to" aria-label="Год до" type="number" min="1880" max="2100" placeholder="До"></div>
+          <div class="divider"></div>
+          <label>Алгоритм<select name="mode" id="mode"><option value="hnsw">HNSW · приближённый</option><option value="exact">Точный поиск</option><option value="auto">Автовыбор PostgreSQL</option></select></label>
+          <label>Ближайших соседей<select name="limit" id="limit"><option value="5">Top 5</option><option value="10" selected>Top 10</option><option value="20">Top 20</option><option value="50">Top 50</option></select></label>
+          <button type="submit" class="secondary wide">Применить фильтры</button>
+        </aside>
+        <section class="results" aria-labelledby="results-title">
+          <div class="results-header"><div><h2 id="results-title">Каталог автомобилей</h2><p id="results-subtitle" aria-live="polite">Загрузка каталога…</p></div><label class="sort-label">Сортировка <select id="sort"><option value="default">По мощности</option><option value="power">Мощность ↓</option><option value="speed">Макс. скорость ↓</option><option value="accel100">0–100 км/ч ↑</option><option value="accel200">0–200 км/ч ↑</option><option value="new">Новые ↓</option><option value="old">Старые ↑</option><option value="alphabet">По названию</option></select></label></div>
+          <div hidden id="telemetry" class="telemetry"><div><span>Алгоритм</span><strong id="actual-mode">—</strong></div><div><span>Эмбеддинг</span><strong id="embedding-time">—</strong></div><div><span>Запрос БД</span><strong id="db-time">—</strong></div><button type="button" class="text-btn" id="compare">Сравнить методы ↗</button></div>
+          <div id="applied-filters" class="conditions" hidden></div><div id="comparison" class="comparison" hidden></div>
+          <div id="error" class="error" role="alert" hidden></div>
+          <div id="cards" class="cards" aria-live="polite"></div>
+          <div id="pagination" class="pagination"></div>
+          <details id="plan-details" hidden><summary>План выполнения PostgreSQL</summary><pre id="plan"></pre></details>
+        </section>
+      </div>
+    </form>
+  </div>
+</section>
+<section id="lab" hidden class="lab-page">
+  <div class="lab-intro"><div class="eyebrow">ИССЛЕДОВАНИЕ</div><h1>Скорость или <em>точность?</em></h1><p>Сравнение полного перебора и HNSW на синтетических нормализованных векторах. Измерения из локального benchmark_results.csv.</p></div>
+  <div class="lab-metrics"><div><strong>30 000</strong><span>векторов</span></div><div><strong>384</strong><span>координаты</span></div><div><strong>30</strong><span>запросов на режим</span></div></div>
+  <div id="benchmark-error" class="error" hidden></div>
+  <div class="chart-layout"><section class="panel"><h2>Время запроса</h2><p>Медиана клиентской задержки, мс · меньше лучше</p><div id="time-chart" class="bars"></div></section><section class="panel"><h2>Recall@10</h2><p>Доля найденных соседей из точного top-10 · больше лучше</p><div id="recall-chart" class="bars"></div></section></div>
+  <section class="panel table-panel"><h2>Результаты измерений</h2><div class="table-wrap"><table><thead><tr><th>Метод</th><th>ef_search</th><th>Медиана, мс</th><th>P95, мс</th><th>Recall@10</th><th>Ускорение</th></tr></thead><tbody id="benchmark-table"></tbody></table></div><p class="note">Это тест алгоритма на случайных векторах, а не оценка релевантности текстового поиска по 200 автомобилям. Точный поиск используется как эталон Recall@10. Чем выше ef_search, тем больше кандидатов проверяет HNSW.</p></section>
+</section>
+</main>
+<footer><span>AUTOBAHN / SEARCH</span><span>Независимый учебный проект · PostgreSQL · pgvector · E5-small</span><details><summary>Источники изображений и данных</summary><div>RS7 C8 (серийная версия, не ABT): © M 93 / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/" target="_blank" rel="noopener">CC BY-SA 3.0 DE</a>. <a href="https://commons.wikimedia.org/wiki/File:1985_Audi_Sport_Quattro_S1_E2_HCC23.jpg" target="_blank" rel="noopener">Sport quattro S1 E2</a>: MrWalkr, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Фотографии масштабируются и кадрируются интерфейсом. <a href="https://github.com/gor3a/vehicle-makes-models/releases/tag/v1.0.3" target="_blank" rel="noopener">Источник каталога</a> (ODbL 1.0), дополнен отдельными источниками производителей. Учебная база не является исчерпывающим техническим справочником.</div></details></footer>
+<dialog id="car-dialog"><div class="dialog-inner"><button type="button" class="close" aria-label="Закрыть" id="close-dialog">×</button><div id="car-detail"></div></div></dialog>
+</body>
+</html>

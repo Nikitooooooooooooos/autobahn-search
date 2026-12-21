@@ -1,0 +1,168 @@
+{
+  "postgresql": "17.10",
+  "pgvector": "1.0.0",
+  "database": {
+    "cars": 200,
+    "embeddings": 200,
+    "min_dims": 384,
+    "max_dims": 384,
+    "speed": 189,
+    "accel100": 184,
+    "accel200": 9
+  },
+  "brands": 6,
+  "benchmark_vectors": 30000,
+  "indexes": [
+    {
+      "indexname": "benchmark_embedding_hnsw_idx",
+      "indexdef": "CREATE INDEX benchmark_embedding_hnsw_idx ON public.benchmark_vectors USING hnsw (embedding vector_cosine_ops) WITH (m='16', ef_construction='64')"
+    },
+    {
+      "indexname": "cars_embedding_hnsw_idx",
+      "indexdef": "CREATE INDEX cars_embedding_hnsw_idx ON public.cars USING hnsw (embedding vector_cosine_ops) WITH (m='16', ef_construction='64')"
+    }
+  ],
+  "embedding_min_cosine": 1.0,
+  "catalog_tests": [
+    {
+      "query": "раллийная легенда",
+      "recall_at_10": 1.0,
+      "exact_ms": 1.55,
+      "hnsw_ms": 1.39,
+      "hnsw_top3": [
+        "Audi Sport quattro",
+        "Mercedes-Benz SL-Class",
+        "Audi Quattro"
+      ]
+    },
+    {
+      "query": "электрический семейный автомобиль",
+      "recall_at_10": 1.0,
+      "exact_ms": 1.55,
+      "hnsw_ms": 1.38,
+      "hnsw_top3": [
+        "Opel Astra",
+        "Volkswagen ID. Buzz",
+        "Volkswagen ID.7 GTX"
+      ]
+    },
+    {
+      "query": "небольшая машина для города",
+      "recall_at_10": 1.0,
+      "exact_ms": 1.52,
+      "hnsw_ms": 1.43,
+      "hnsw_top3": [
+        "Volkswagen up! GTI",
+        "Opel Corsa",
+        "Opel Corsa"
+      ]
+    },
+    {
+      "query": "комфортный седан для путешествий",
+      "recall_at_10": 1.0,
+      "exact_ms": 1.48,
+      "hnsw_ms": 1.35,
+      "hnsw_top3": [
+        "Mercedes-Benz E-Class",
+        "Mercedes-Benz E-Class",
+        "Mercedes-Benz E-Class"
+      ]
+    },
+    {
+      "query": "классическое заднеприводное купе",
+      "recall_at_10": 1.0,
+      "exact_ms": 1.51,
+      "hnsw_ms": 1.53,
+      "hnsw_top3": [
+        "Mercedes-Benz C-Class",
+        "Mercedes-Benz S-Class",
+        "Mercedes-Benz S-Class"
+      ]
+    },
+    {
+      "query": "родстер на механике",
+      "recall_at_10": 1.0,
+      "exact_ms": 1.49,
+      "hnsw_ms": 1.37,
+      "hnsw_top3": [
+        "Porsche Speedster",
+        "Opel Speedster",
+        "Porsche 718 Boxster GTS"
+      ]
+    }
+  ],
+  "benchmark": [
+    {
+      "ef_search": null,
+      "median_ms": 11.082699999860779,
+      "method": "exact",
+      "p95_ms": 11.255469999832712,
+      "recall_pct": 100.0,
+      "samples": 30,
+      "speedup": 1.0
+    },
+    {
+      "ef_search": 10,
+      "median_ms": 0.7337499991990626,
+      "method": "hnsw",
+      "p95_ms": 1.1496899997837315,
+      "recall_pct": 3.3333333333333335,
+      "samples": 30,
+      "speedup": 15.104190816978932
+    },
+    {
+      "ef_search": 40,
+      "median_ms": 1.2001500008409494,
+      "method": "hnsw",
+      "p95_ms": 1.4799500000663102,
+      "recall_pct": 16.0,
+      "samples": 30,
+      "speedup": 9.23442902311802
+    },
+    {
+      "ef_search": 100,
+      "median_ms": 2.0711999995910446,
+      "method": "hnsw",
+      "p95_ms": 2.4849800000083633,
+      "recall_pct": 26.0,
+      "samples": 30,
+      "speedup": 5.350859406165045
+    },
+    {
+      "ef_search": 200,
+      "median_ms": 3.61109999994369,
+      "method": "hnsw",
+      "p95_ms": 3.9218149995576823,
+      "recall_pct": 39.666666666666664,
+      "samples": 30,
+      "speedup": 3.0690648279010824
+    },
+    {
+      "ef_search": 400,
+      "median_ms": 5.999699999847508,
+      "method": "hnsw",
+      "p95_ms": 6.734985000184679,
+      "recall_pct": 63.66666666666666,
+      "samples": 30,
+      "speedup": 1.8472090271417678
+    },
+    {
+      "ef_search": 800,
+      "median_ms": 10.225699999864446,
+      "method": "hnsw",
+      "p95_ms": 10.918585000399617,
+      "recall_pct": 89.33333333333333,
+      "samples": 30,
+      "speedup": 1.083808443432498
+    },
+    {
+      "ef_search": 1000,
+      "median_ms": 12.082899999768415,
+      "method": "hnsw",
+      "p95_ms": 13.817319999088793,
+      "recall_pct": 92.0,
+      "samples": 30,
+      "speedup": 0.9172218589968628
+    }
+  ]
+}

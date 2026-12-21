@@ -1,0 +1,11 @@
+The two optional photographs are downloaded by install_ui.py into this folder.
+Audi RS 7 Sportback (C8) – f 06082021.jpg — © M 93 / Wikimedia Commons,
+CC BY-SA 3.0 Germany: https://creativecommons.org/licenses/by-sa/3.0/de/
+Source: https://commons.wikimedia.org/wiki/File:Audi_RS_7_Sportback_(C8)_%E2%80%93_f_06082021.jpg
+The pictured car is a standard RS7 C8, not the ABT edition.
+
+1985 Audi Sport Quattro S1 E2 HCC23.jpg — MrWalkr / Wikimedia Commons,
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Source: https://commons.wikimedia.org/wiki/File:1985_Audi_Sport_Quattro_S1_E2_HCC23.jpg
+
+Photographs are displayed with CSS crops; original downloaded files are unchanged.

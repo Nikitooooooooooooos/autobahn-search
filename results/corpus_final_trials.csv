@@ -1,0 +1,676 @@
+﻿group,query,corpus,rank,id,brand,model,similarity,relevance,ndcg_at_5
+initial,раллийная легенда,current,1,95,Mercedes-Benz,SLR McLaren,0.780734,0,0.453986
+initial,раллийная легенда,current,2,97,Mercedes-Benz,SL-Class,0.78023,0,0.453986
+initial,раллийная легенда,current,3,199,Audi,Sport quattro,0.779438,3,0.453986
+initial,раллийная легенда,current,4,137,Porsche,911 Carrera,0.77442,0,0.453986
+initial,раллийная легенда,current,5,38,Audi,Quattro,0.773477,1,0.453986
+initial,электрический семейный автомобиль,current,1,23,Opel,Astra,0.855717,1,0.684352
+initial,электрический семейный автомобиль,current,2,182,Volkswagen,ID. Buzz,0.846726,1,0.684352
+initial,электрический семейный автомобиль,current,3,22,Opel,Astra,0.844257,0,0.684352
+initial,электрический семейный автомобиль,current,4,21,Opel,Corsa,0.844079,0,0.684352
+initial,электрический семейный автомобиль,current,5,183,Volkswagen,ID.7 GTX,0.842581,1,0.684352
+initial,классическое заднеприводное купе,current,1,152,Porsche,911 Sport Classic,0.84194,0,0.0
+initial,классическое заднеприводное купе,current,2,105,Mercedes-Benz,S-Class,0.841828,0,0.0
+initial,классическое заднеприводное купе,current,3,102,Mercedes-Benz,C-Class,0.840305,0,0.0
+initial,классическое заднеприводное купе,current,4,107,Mercedes-Benz,S-Class,0.840289,0,0.0
+initial,классическое заднеприводное купе,current,5,106,Mercedes-Benz,S-Class,0.839596,0,0.0
+initial,небольшая машина для ежедневных поездок по городу,current,1,182,Volkswagen,ID. Buzz,0.828003,0,0.345191
+initial,небольшая машина для ежедневных поездок по городу,current,2,186,Volkswagen,up! GTI,0.822594,1,0.345191
+initial,небольшая машина для ежедневных поездок по городу,current,3,183,Volkswagen,ID.7 GTX,0.819051,0,0.345191
+initial,небольшая машина для ежедневных поездок по городу,current,4,23,Opel,Astra,0.815313,0,0.345191
+initial,небольшая машина для ежедневных поездок по городу,current,5,21,Opel,Corsa,0.813235,1,0.345191
+initial,большой комфортный седан для дальних поездок,current,1,182,Volkswagen,ID. Buzz,0.806524,0,0.0
+initial,большой комфортный седан для дальних поездок,current,2,3,BMW,3 Series,0.801953,0,0.0
+initial,большой комфортный седан для дальних поездок,current,3,157,Porsche,718 Boxster GTS,0.798789,0,0.0
+initial,большой комфортный седан для дальних поездок,current,4,178,Volkswagen,Passat R,0.797304,0,0.0
+initial,большой комфортный седан для дальних поездок,current,5,74,BMW,M5,0.796233,0,0.0
+initial,спорткар с десятицилиндровым мотором V10,current,1,130,Porsche,Carrera GT,0.857154,1,0.850345
+initial,спорткар с десятицилиндровым мотором V10,current,2,95,Mercedes-Benz,SLR McLaren,0.845517,0,0.850345
+initial,спорткар с десятицилиндровым мотором V10,current,3,76,BMW,M5,0.842161,0,0.850345
+initial,спорткар с десятицилиндровым мотором V10,current,4,96,Mercedes-Benz,SLS AMG,0.834746,0,0.850345
+initial,спорткар с десятицилиндровым мотором V10,current,5,40,Audi,R8 GT,0.833059,1,0.850345
+initial,полноприводный бензиновый универсал,current,1,18,Volkswagen,Golf,0.849729,1,0.50874
+initial,полноприводный бензиновый универсал,current,2,112,Mercedes-Benz,AMG ONE,0.846061,0,0.50874
+initial,полноприводный бензиновый универсал,current,3,5,Audi,RS6,0.83586,1,0.50874
+initial,полноприводный бензиновый универсал,current,4,23,Opel,Astra,0.835194,0,0.50874
+initial,полноприводный бензиновый универсал,current,5,182,Volkswagen,ID. Buzz,0.834184,0,0.50874
+initial,родстер с ручным переключением передач,current,1,190,Opel,Speedster,0.840949,1,0.83042
+initial,родстер с ручным переключением передач,current,2,154,Porsche,Speedster,0.824544,1,0.83042
+initial,родстер с ручным переключением передач,current,3,84,BMW,Z4,0.823892,0,0.83042
+initial,родстер с ручным переключением передач,current,4,157,Porsche,718 Boxster GTS,0.82171,1,0.83042
+initial,родстер с ручным переключением передач,current,5,83,BMW,Z3,0.821633,1,0.83042
+initial,гибридный кроссовер,current,1,8,BMW,X3,0.870005,1,0.636682
+initial,гибридный кроссовер,current,2,161,Porsche,Cayenne Turbo E-Hybrid,0.861456,1,0.636682
+initial,гибридный кроссовер,current,3,7,BMW,X3,0.860077,0,0.636682
+initial,гибридный кроссовер,current,4,6,BMW,X3,0.859068,0,0.636682
+initial,гибридный кроссовер,current,5,9,BMW,X3,0.854743,0,0.636682
+initial,спортивный переднеприводный хэтчбек,current,1,16,Volkswagen,Golf,0.862543,1,0.722727
+initial,спортивный переднеприводный хэтчбек,current,2,15,Volkswagen,Golf,0.854178,1,0.722727
+initial,спортивный переднеприводный хэтчбек,current,3,172,Volkswagen,Golf GTI,0.853217,1,0.722727
+initial,спортивный переднеприводный хэтчбек,current,4,17,Volkswagen,Golf,0.8532,0,0.722727
+initial,спортивный переднеприводный хэтчбек,current,5,171,Volkswagen,Golf GTI,0.849745,0,0.722727
+initial,электрический седан,current,1,12,Mercedes-Benz,E-Class,0.82147,0,0.386853
+initial,электрический седан,current,2,55,Audi,e-tron GT,0.819333,1,0.386853
+initial,электрический седан,current,3,3,BMW,3 Series,0.818814,0,0.386853
+initial,электрический седан,current,4,22,Opel,Astra,0.815808,0,0.386853
+initial,электрический седан,current,5,11,Mercedes-Benz,E-Class,0.815499,0,0.386853
+initial,дизельный седан,current,1,3,BMW,3 Series,0.828079,0,0.202107
+initial,дизельный седан,current,2,31,Audi,A4 DTM Edition,0.82805,0,0.202107
+initial,дизельный седан,current,3,178,Volkswagen,Passat R,0.825832,0,0.202107
+initial,дизельный седан,current,4,12,Mercedes-Benz,E-Class,0.824876,1,0.202107
+initial,дизельный седан,current,5,74,BMW,M5,0.823939,0,0.202107
+initial,купе с двенадцатицилиндровым двигателем,current,1,177,Volkswagen,Phaeton,0.844272,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,current,2,37,Audi,Coupe S2,0.839846,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,current,3,122,Mercedes-Benz,SL AMG,0.834694,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,current,4,168,Volkswagen,Beetle,0.833115,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,current,5,66,BMW,M3,0.832766,0,0.0
+initial,машина с механической коробкой из восьмидесятых,current,1,86,BMW,8 Series,0.868524,1,0.50874
+initial,машина с механической коробкой из восьмидесятых,current,2,27,Audi,80 Avant S2,0.834401,0,0.50874
+initial,машина с механической коробкой из восьмидесятых,current,3,171,Volkswagen,Golf GTI,0.833277,1,0.50874
+initial,машина с механической коробкой из восьмидесятых,current,4,26,Audi,80 Avant RS2,0.832597,0,0.50874
+initial,машина с механической коробкой из восьмидесятых,current,5,75,BMW,M5,0.829257,0,0.50874
+initial,гибридный автомобиль 2020-х годов,current,1,112,Mercedes-Benz,AMG ONE,0.86112,1,0.699215
+initial,гибридный автомобиль 2020-х годов,current,2,180,Volkswagen,Touareg R,0.848594,1,0.699215
+initial,гибридный автомобиль 2020-х годов,current,3,113,Mercedes-Benz,AMG GT,0.848505,0,0.699215
+initial,гибридный автомобиль 2020-х годов,current,4,161,Porsche,Cayenne Turbo E-Hybrid,0.847474,1,0.699215
+initial,гибридный автомобиль 2020-х годов,current,5,182,Volkswagen,ID. Buzz,0.847129,0,0.699215
+additional,старое купе с приводом на заднюю ось,current,1,37,Audi,Coupe S2,0.835263,0,0.213986
+additional,старое купе с приводом на заднюю ось,current,2,188,Opel,Manta,0.83065,1,0.213986
+additional,старое купе с приводом на заднюю ось,current,3,51,Audi,TT,0.829769,0,0.213986
+additional,старое купе с приводом на заднюю ось,current,4,24,Audi,100,0.828748,0,0.213986
+additional,старое купе с приводом на заднюю ось,current,5,38,Audi,Quattro,0.826112,0,0.213986
+additional,семейная машина на электротяге с практичным кузовом,current,1,182,Volkswagen,ID. Buzz,0.839891,1,0.50874
+additional,семейная машина на электротяге с практичным кузовом,current,2,165,Porsche,Taycan Turbo,0.838831,0,0.50874
+additional,семейная машина на электротяге с практичным кузовом,current,3,23,Opel,Astra,0.834805,1,0.50874
+additional,семейная машина на электротяге с практичным кузовом,current,4,183,Volkswagen,ID.7 GTX,0.83398,0,0.50874
+additional,семейная машина на электротяге с практичным кузовом,current,5,12,Mercedes-Benz,E-Class,0.831396,0,0.50874
+additional,электрический хэтчбек,current,1,22,Opel,Astra,0.870088,1,0.671386
+additional,электрический хэтчбек,current,2,186,Volkswagen,up! GTI,0.852481,0,0.671386
+additional,электрический хэтчбек,current,3,55,Audi,e-tron GT,0.850081,0,0.671386
+additional,электрический хэтчбек,current,4,21,Opel,Corsa,0.849182,1,0.671386
+additional,электрический хэтчбек,current,5,128,Mercedes-Benz,AMG EQS,0.846614,0,0.671386
+additional,бензиновый седан с полным приводом,current,1,3,BMW,3 Series,0.847323,1,0.699215
+additional,бензиновый седан с полным приводом,current,2,118,Mercedes-Benz,CLS AMG,0.847137,1,0.699215
+additional,бензиновый седан с полным приводом,current,3,196,Opel,Vectra OPC,0.844382,0,0.699215
+additional,бензиновый седан с полным приводом,current,4,78,BMW,M5,0.844339,1,0.699215
+additional,бензиновый седан с полным приводом,current,5,74,BMW,M5,0.842407,0,0.699215
+additional,дизельный универсал,current,1,18,Volkswagen,Golf,0.841507,0,0.0
+additional,дизельный универсал,current,2,2,Audi,A7,0.832094,0,0.0
+additional,дизельный универсал,current,3,56,Audi,Q7,0.831433,0,0.0
+additional,дизельный универсал,current,4,5,Audi,RS6,0.828816,0,0.0
+additional,дизельный универсал,current,5,186,Volkswagen,up! GTI,0.827153,0,0.0
+additional,купе с мотором V12,current,1,122,Mercedes-Benz,SL AMG,0.846985,0,0.0
+additional,купе с мотором V12,current,2,177,Volkswagen,Phaeton,0.840411,0,0.0
+additional,купе с мотором V12,current,3,110,Mercedes-Benz,G-Class AMG,0.839441,0,0.0
+additional,купе с мотором V12,current,4,109,Mercedes-Benz,S-Class AMG,0.836062,0,0.0
+additional,купе с мотором V12,current,5,121,Mercedes-Benz,SL AMG,0.835905,0,0.0
+additional,купе с турбомотором и механикой,current,1,198,BMW,3.0 CSL,0.846184,1,0.33916
+additional,купе с турбомотором и механикой,current,2,113,Mercedes-Benz,AMG GT,0.841107,0,0.33916
+additional,купе с турбомотором и механикой,current,3,114,Mercedes-Benz,AMG GT,0.839261,0,0.33916
+additional,купе с турбомотором и механикой,current,4,62,BMW,1 Series M,0.838989,0,0.33916
+additional,купе с турбомотором и механикой,current,5,140,Porsche,911 Turbo,0.836753,0,0.33916
+additional,мощный полноприводный кроссовер,current,1,91,BMW,XM,0.858486,1,1.0
+additional,мощный полноприводный кроссовер,current,2,179,Volkswagen,Touareg,0.853213,1,1.0
+additional,мощный полноприводный кроссовер,current,3,89,BMW,X5 M,0.852081,1,1.0
+additional,мощный полноприводный кроссовер,current,4,161,Porsche,Cayenne Turbo E-Hybrid,0.850501,1,1.0
+additional,мощный полноприводный кроссовер,current,5,180,Volkswagen,Touareg R,0.850335,1,1.0
+additional,открытый заднеприводный родстер,current,1,83,BMW,Z3,0.845564,1,1.0
+additional,открытый заднеприводный родстер,current,2,84,BMW,Z4,0.844995,1,1.0
+additional,открытый заднеприводный родстер,current,3,190,Opel,Speedster,0.843332,1,1.0
+additional,открытый заднеприводный родстер,current,4,154,Porsche,Speedster,0.831468,1,1.0
+additional,открытый заднеприводный родстер,current,5,82,BMW,Z1,0.831403,1,1.0
+additional,переднеприводная машина из девяностых,current,1,24,Audi,100,0.828153,0,0.246302
+additional,переднеприводная машина из девяностых,current,2,184,Volkswagen,Lupo,0.827699,1,0.246302
+additional,переднеприводная машина из девяностых,current,3,86,BMW,8 Series,0.82428,0,0.246302
+additional,переднеприводная машина из девяностых,current,4,175,Volkswagen,Scirocco,0.822498,0,0.246302
+additional,переднеприводная машина из девяностых,current,5,169,Volkswagen,Corrado,0.82225,0,0.246302
+additional,седан с V10,current,1,76,BMW,M5,0.836015,1,0.850345
+additional,седан с V10,current,2,3,BMW,3 Series,0.819633,0,0.850345
+additional,седан с V10,current,3,77,BMW,M5,0.814965,0,0.850345
+additional,седан с V10,current,4,116,Mercedes-Benz,S-Class Maybach,0.814773,0,0.850345
+additional,седан с V10,current,5,49,Audi,S8,0.810406,1,0.850345
+additional,гибридный седан,current,1,3,BMW,3 Series,0.826127,0,0.5
+additional,гибридный седан,current,2,196,Opel,Vectra OPC,0.824138,0,0.5
+additional,гибридный седан,current,3,79,BMW,M5,0.81992,1,0.5
+additional,гибридный седан,current,4,69,BMW,M3,0.819537,0,0.5
+additional,гибридный седан,current,5,47,Audi,RS6,0.817859,0,0.5
+initial,раллийная легенда,compact,1,199,Audi,Sport quattro,0.805772,3,0.862788
+initial,раллийная легенда,compact,2,97,Mercedes-Benz,SL-Class,0.790532,0,0.862788
+initial,раллийная легенда,compact,3,94,Mercedes-Benz,SLR McLaren,0.787523,0,0.862788
+initial,раллийная легенда,compact,4,95,Mercedes-Benz,SLR McLaren,0.784357,0,0.862788
+initial,раллийная легенда,compact,5,38,Audi,Quattro,0.782164,1,0.862788
+initial,электрический семейный автомобиль,compact,1,23,Opel,Astra,0.891202,1,0.722727
+initial,электрический семейный автомобиль,compact,2,183,Volkswagen,ID.7 GTX,0.874738,1,0.722727
+initial,электрический семейный автомобиль,compact,3,182,Volkswagen,ID. Buzz,0.870713,1,0.722727
+initial,электрический семейный автомобиль,compact,4,165,Porsche,Taycan Turbo,0.865607,0,0.722727
+initial,электрический семейный автомобиль,compact,5,21,Opel,Corsa,0.864038,0,0.722727
+initial,классическое заднеприводное купе,compact,1,105,Mercedes-Benz,S-Class,0.886735,0,0.0
+initial,классическое заднеприводное купе,compact,2,107,Mercedes-Benz,S-Class,0.885988,0,0.0
+initial,классическое заднеприводное купе,compact,3,103,Mercedes-Benz,S-Class,0.883044,0,0.0
+initial,классическое заднеприводное купе,compact,4,106,Mercedes-Benz,S-Class,0.882703,0,0.0
+initial,классическое заднеприводное купе,compact,5,104,Mercedes-Benz,S-Class,0.881882,0,0.0
+initial,небольшая машина для ежедневных поездок по городу,compact,1,21,Opel,Corsa,0.870265,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact,2,28,Audi,A1 Quattro,0.859234,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact,3,88,BMW,i3,0.857719,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact,4,19,Opel,Corsa,0.85687,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact,5,186,Volkswagen,up! GTI,0.856183,1,1.0
+initial,большой комфортный седан для дальних поездок,compact,1,11,Mercedes-Benz,E-Class,0.845372,1,0.639945
+initial,большой комфортный седан для дальних поездок,compact,2,157,Porsche,718 Boxster GTS,0.837841,0,0.639945
+initial,большой комфортный седан для дальних поездок,compact,3,12,Mercedes-Benz,E-Class,0.837725,1,0.639945
+initial,большой комфортный седан для дальних поездок,compact,4,3,BMW,3 Series,0.832274,0,0.639945
+initial,большой комфортный седан для дальних поездок,compact,5,10,Mercedes-Benz,E-Class,0.831092,1,0.639945
+initial,спорткар с десятицилиндровым мотором V10,compact,1,130,Porsche,Carrera GT,0.856663,1,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact,2,16,Volkswagen,Golf,0.847177,0,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact,3,95,Mercedes-Benz,SLR McLaren,0.84247,0,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact,4,40,Audi,R8 GT,0.841868,1,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact,5,96,Mercedes-Benz,SLS AMG,0.839399,0,0.877215
+initial,полноприводный бензиновый универсал,compact,1,18,Volkswagen,Golf,0.901035,1,0.853932
+initial,полноприводный бензиновый универсал,compact,2,44,Audi,RS 4 Avant,0.886088,1,0.853932
+initial,полноприводный бензиновый универсал,compact,3,32,Audi,A4 Allroad,0.885387,1,0.853932
+initial,полноприводный бензиновый универсал,compact,4,111,Mercedes-Benz,AMG G 63,0.883846,0,0.853932
+initial,полноприводный бензиновый универсал,compact,5,124,Mercedes-Benz,AMG C-Class,0.883555,1,0.853932
+initial,родстер с ручным переключением передач,compact,1,190,Opel,Speedster,0.859834,1,0.722727
+initial,родстер с ручным переключением передач,compact,2,154,Porsche,Speedster,0.858097,1,0.722727
+initial,родстер с ручным переключением передач,compact,3,157,Porsche,718 Boxster GTS,0.852354,1,0.722727
+initial,родстер с ручным переключением передач,compact,4,155,Porsche,Boxster,0.848656,0,0.722727
+initial,родстер с ручным переключением передач,compact,5,84,BMW,Z4,0.841845,0,0.722727
+initial,гибридный кроссовер,compact,1,161,Porsche,Cayenne Turbo E-Hybrid,0.897562,1,0.95583
+initial,гибридный кроссовер,compact,2,8,BMW,X3,0.897382,1,0.95583
+initial,гибридный кроссовер,compact,3,6,BMW,X3,0.891178,0,0.95583
+initial,гибридный кроссовер,compact,4,180,Volkswagen,Touareg R,0.89109,1,0.95583
+initial,гибридный кроссовер,compact,5,91,BMW,XM,0.889323,1,0.95583
+initial,спортивный переднеприводный хэтчбек,compact,1,15,Volkswagen,Golf,0.898328,1,0.83042
+initial,спортивный переднеприводный хэтчбек,compact,2,16,Volkswagen,Golf,0.894227,1,0.83042
+initial,спортивный переднеприводный хэтчбек,compact,3,58,Audi,S1,0.893336,0,0.83042
+initial,спортивный переднеприводный хэтчбек,compact,4,193,Opel,Astra OPC,0.891843,1,0.83042
+initial,спортивный переднеприводный хэтчбек,compact,5,194,Opel,Corsa OPC,0.891726,1,0.83042
+initial,электрический седан,compact,1,165,Porsche,Taycan Turbo,0.864669,1,1.0
+initial,электрический седан,compact,2,55,Audi,e-tron GT,0.859106,1,1.0
+initial,электрический седан,compact,3,12,Mercedes-Benz,E-Class,0.855238,0,1.0
+initial,электрический седан,compact,4,125,Mercedes-Benz,AMG E-Class,0.849449,0,1.0
+initial,электрический седан,compact,5,11,Mercedes-Benz,E-Class,0.848134,0,1.0
+initial,дизельный седан,compact,1,12,Mercedes-Benz,E-Class,0.87682,1,0.765361
+initial,дизельный седан,compact,2,11,Mercedes-Benz,E-Class,0.868569,1,0.765361
+initial,дизельный седан,compact,3,77,BMW,M5,0.863992,0,0.765361
+initial,дизельный седан,compact,4,76,BMW,M5,0.862611,0,0.765361
+initial,дизельный седан,compact,5,78,BMW,M5,0.860092,0,0.765361
+initial,купе с двенадцатицилиндровым двигателем,compact,1,198,BMW,3.0 CSL,0.856096,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact,2,37,Audi,Coupe S2,0.854684,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact,3,187,Volkswagen,XL1,0.854085,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact,4,177,Volkswagen,Phaeton,0.851274,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact,5,63,BMW,M2 CS,0.850558,0,0.0
+initial,машина с механической коробкой из восьмидесятых,compact,1,86,BMW,8 Series,0.880301,1,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact,2,27,Audi,80 Avant S2,0.851739,0,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact,3,171,Volkswagen,Golf GTI,0.850651,1,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact,4,40,Audi,R8 GT,0.847097,0,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact,5,49,Audi,S8,0.845081,0,0.50874
+initial,гибридный автомобиль 2020-х годов,compact,1,112,Mercedes-Benz,AMG ONE,0.887812,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact,2,180,Volkswagen,Touareg R,0.873895,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact,3,8,BMW,X3,0.872881,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact,4,79,BMW,M5,0.872021,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact,5,161,Porsche,Cayenne Turbo E-Hybrid,0.871861,1,1.0
+additional,старое купе с приводом на заднюю ось,compact,1,86,BMW,8 Series,0.852545,1,0.485229
+additional,старое купе с приводом на заднюю ось,compact,2,24,Audi,100,0.851795,0,0.485229
+additional,старое купе с приводом на заднюю ось,compact,3,119,Mercedes-Benz,CL AMG,0.851652,0,0.485229
+additional,старое купе с приводом на заднюю ось,compact,4,61,BMW,3.0 CSL,0.849545,1,0.485229
+additional,старое купе с приводом на заднюю ось,compact,5,37,Audi,Coupe S2,0.849513,0,0.485229
+additional,семейная машина на электротяге с практичным кузовом,compact,1,23,Opel,Astra,0.864421,1,0.616434
+additional,семейная машина на электротяге с практичным кузовом,compact,2,183,Volkswagen,ID.7 GTX,0.858663,0,0.616434
+additional,семейная машина на электротяге с практичным кузовом,compact,3,165,Porsche,Taycan Turbo,0.857943,0,0.616434
+additional,семейная машина на электротяге с практичным кузовом,compact,4,182,Volkswagen,ID. Buzz,0.851044,1,0.616434
+additional,семейная машина на электротяге с практичным кузовом,compact,5,166,Porsche,Taycan Cross Turismo,0.848595,1,0.616434
+additional,электрический хэтчбек,compact,1,22,Opel,Astra,0.898254,1,0.765361
+additional,электрический хэтчбек,compact,2,21,Opel,Corsa,0.880291,1,0.765361
+additional,электрический хэтчбек,compact,3,128,Mercedes-Benz,AMG EQS,0.87812,0,0.765361
+additional,электрический хэтчбек,compact,4,186,Volkswagen,up! GTI,0.876111,0,0.765361
+additional,электрический хэтчбек,compact,5,183,Volkswagen,ID.7 GTX,0.874237,0,0.765361
+additional,бензиновый седан с полным приводом,compact,1,3,BMW,3 Series,0.886031,1,1.0
+additional,бензиновый седан с полным приводом,compact,2,78,BMW,M5,0.885489,1,1.0
+additional,бензиновый седан с полным приводом,compact,3,116,Mercedes-Benz,S-Class Maybach,0.878494,1,1.0
+additional,бензиновый седан с полным приводом,compact,4,118,Mercedes-Benz,CLS AMG,0.878172,1,1.0
+additional,бензиновый седан с полным приводом,compact,5,47,Audi,RS6,0.875538,1,1.0
+additional,дизельный универсал,compact,1,34,Audi,A6 allroad,0.872647,1,1.0
+additional,дизельный универсал,compact,2,18,Volkswagen,Golf,0.865257,0,1.0
+additional,дизельный универсал,compact,3,56,Audi,Q7,0.864627,0,1.0
+additional,дизельный универсал,compact,4,44,Audi,RS 4 Avant,0.860454,0,1.0
+additional,дизельный универсал,compact,5,32,Audi,A4 Allroad,0.856304,0,1.0
+additional,купе с мотором V12,compact,1,122,Mercedes-Benz,SL AMG,0.851554,0,0.0
+additional,купе с мотором V12,compact,2,110,Mercedes-Benz,G-Class AMG,0.850736,0,0.0
+additional,купе с мотором V12,compact,3,187,Volkswagen,XL1,0.848831,0,0.0
+additional,купе с мотором V12,compact,4,109,Mercedes-Benz,S-Class AMG,0.846246,0,0.0
+additional,купе с мотором V12,compact,5,66,BMW,M3,0.846141,0,0.0
+additional,купе с турбомотором и механикой,compact,1,198,BMW,3.0 CSL,0.882859,1,0.553146
+additional,купе с турбомотором и механикой,compact,2,134,Porsche,944 Turbo,0.871636,1,0.553146
+additional,купе с турбомотором и механикой,compact,3,142,Porsche,911 Turbo,0.870958,0,0.553146
+additional,купе с турбомотором и механикой,compact,4,141,Porsche,911 Turbo,0.869086,0,0.553146
+additional,купе с турбомотором и механикой,compact,5,135,Porsche,968 Turbo S,0.86719,0,0.553146
+additional,мощный полноприводный кроссовер,compact,1,89,BMW,X5 M,0.891086,1,1.0
+additional,мощный полноприводный кроссовер,compact,2,90,BMW,X6 M,0.887473,1,1.0
+additional,мощный полноприводный кроссовер,compact,3,53,Audi,RS Q8,0.886247,1,1.0
+additional,мощный полноприводный кроссовер,compact,4,91,BMW,XM,0.884045,1,1.0
+additional,мощный полноприводный кроссовер,compact,5,180,Volkswagen,Touareg R,0.882503,1,1.0
+additional,открытый заднеприводный родстер,compact,1,154,Porsche,Speedster,0.89486,1,1.0
+additional,открытый заднеприводный родстер,compact,2,190,Opel,Speedster,0.894194,1,1.0
+additional,открытый заднеприводный родстер,compact,3,157,Porsche,718 Boxster GTS,0.89061,1,1.0
+additional,открытый заднеприводный родстер,compact,4,155,Porsche,Boxster,0.88845,1,1.0
+additional,открытый заднеприводный родстер,compact,5,84,BMW,Z4,0.886369,1,1.0
+additional,переднеприводная машина из девяностых,compact,1,24,Audi,100,0.870079,0,0.363318
+additional,переднеприводная машина из девяностых,compact,2,192,Opel,Kadett,0.850125,0,0.363318
+additional,переднеприводная машина из девяностых,compact,3,36,Audi,Cabriolet,0.849492,1,0.363318
+additional,переднеприводная машина из девяностых,compact,4,184,Volkswagen,Lupo,0.848058,1,0.363318
+additional,переднеприводная машина из девяностых,compact,5,86,BMW,8 Series,0.845679,0,0.363318
+additional,седан с V10,compact,1,76,BMW,M5,0.846541,1,0.613147
+additional,седан с V10,compact,2,77,BMW,M5,0.839015,0,0.613147
+additional,седан с V10,compact,3,79,BMW,M5,0.830326,0,0.613147
+additional,седан с V10,compact,4,116,Mercedes-Benz,S-Class Maybach,0.829563,0,0.613147
+additional,седан с V10,compact,5,78,BMW,M5,0.829551,0,0.613147
+additional,гибридный седан,compact,1,79,BMW,M5,0.879773,1,1.0
+additional,гибридный седан,compact,2,12,Mercedes-Benz,E-Class,0.867363,0,1.0
+additional,гибридный седан,compact,3,10,Mercedes-Benz,E-Class,0.860969,0,1.0
+additional,гибридный седан,compact,4,3,BMW,3 Series,0.852497,0,1.0
+additional,гибридный седан,compact,5,77,BMW,M5,0.852073,0,1.0
+initial,раллийная легенда,compact_metrics,1,199,Audi,Sport quattro,0.802802,3,0.817604
+initial,раллийная легенда,compact_metrics,2,97,Mercedes-Benz,SL-Class,0.787559,0,0.817604
+initial,раллийная легенда,compact_metrics,3,94,Mercedes-Benz,SLR McLaren,0.783789,0,0.817604
+initial,раллийная легенда,compact_metrics,4,95,Mercedes-Benz,SLR McLaren,0.78332,0,0.817604
+initial,раллийная легенда,compact_metrics,5,93,Mercedes-Benz,CLK GTR,0.776298,0,0.817604
+initial,электрический семейный автомобиль,compact_metrics,1,23,Opel,Astra,0.882521,1,0.699215
+initial,электрический семейный автомобиль,compact_metrics,2,183,Volkswagen,ID.7 GTX,0.864516,1,0.699215
+initial,электрический семейный автомобиль,compact_metrics,3,21,Opel,Corsa,0.858079,0,0.699215
+initial,электрический семейный автомобиль,compact_metrics,4,182,Volkswagen,ID. Buzz,0.857964,1,0.699215
+initial,электрический семейный автомобиль,compact_metrics,5,165,Porsche,Taycan Turbo,0.857166,0,0.699215
+initial,классическое заднеприводное купе,compact_metrics,1,105,Mercedes-Benz,S-Class,0.879173,0,0.0
+initial,классическое заднеприводное купе,compact_metrics,2,152,Porsche,911 Sport Classic,0.878993,0,0.0
+initial,классическое заднеприводное купе,compact_metrics,3,107,Mercedes-Benz,S-Class,0.877111,0,0.0
+initial,классическое заднеприводное купе,compact_metrics,4,106,Mercedes-Benz,S-Class,0.874169,0,0.0
+initial,классическое заднеприводное купе,compact_metrics,5,103,Mercedes-Benz,S-Class,0.87378,0,0.0
+initial,небольшая машина для ежедневных поездок по городу,compact_metrics,1,21,Opel,Corsa,0.861951,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact_metrics,2,186,Volkswagen,up! GTI,0.852092,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact_metrics,3,20,Opel,Corsa,0.850739,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact_metrics,4,28,Audi,A1 Quattro,0.85021,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,compact_metrics,5,88,BMW,i3,0.850187,1,1.0
+initial,большой комфортный седан для дальних поездок,compact_metrics,1,11,Mercedes-Benz,E-Class,0.839783,1,0.699215
+initial,большой комфортный седан для дальних поездок,compact_metrics,2,12,Mercedes-Benz,E-Class,0.834473,1,0.699215
+initial,большой комфортный седан для дальних поездок,compact_metrics,3,157,Porsche,718 Boxster GTS,0.833211,0,0.699215
+initial,большой комфортный седан для дальних поездок,compact_metrics,4,10,Mercedes-Benz,E-Class,0.829922,1,0.699215
+initial,большой комфортный седан для дальних поездок,compact_metrics,5,3,BMW,3 Series,0.829099,0,0.699215
+initial,спорткар с десятицилиндровым мотором V10,compact_metrics,1,130,Porsche,Carrera GT,0.854318,1,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact_metrics,2,16,Volkswagen,Golf,0.845705,0,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact_metrics,3,95,Mercedes-Benz,SLR McLaren,0.843189,0,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact_metrics,4,40,Audi,R8 GT,0.840592,1,0.877215
+initial,спорткар с десятицилиндровым мотором V10,compact_metrics,5,96,Mercedes-Benz,SLS AMG,0.839111,0,0.877215
+initial,полноприводный бензиновый универсал,compact_metrics,1,18,Volkswagen,Golf,0.901562,1,1.0
+initial,полноприводный бензиновый универсал,compact_metrics,2,32,Audi,A4 Allroad,0.881209,1,1.0
+initial,полноприводный бензиновый универсал,compact_metrics,3,44,Audi,RS 4 Avant,0.880408,1,1.0
+initial,полноприводный бензиновый универсал,compact_metrics,4,124,Mercedes-Benz,AMG C-Class,0.878693,1,1.0
+initial,полноприводный бензиновый универсал,compact_metrics,5,43,Audi,RS 4 Avant,0.876522,1,1.0
+initial,родстер с ручным переключением передач,compact_metrics,1,190,Opel,Speedster,0.85738,1,0.699215
+initial,родстер с ручным переключением передач,compact_metrics,2,154,Porsche,Speedster,0.850151,1,0.699215
+initial,родстер с ручным переключением передач,compact_metrics,3,155,Porsche,Boxster,0.848365,0,0.699215
+initial,родстер с ручным переключением передач,compact_metrics,4,157,Porsche,718 Boxster GTS,0.846245,1,0.699215
+initial,родстер с ручным переключением передач,compact_metrics,5,84,BMW,Z4,0.835355,0,0.699215
+initial,гибридный кроссовер,compact_metrics,1,8,BMW,X3,0.889069,1,1.0
+initial,гибридный кроссовер,compact_metrics,2,161,Porsche,Cayenne Turbo E-Hybrid,0.888217,1,1.0
+initial,гибридный кроссовер,compact_metrics,3,180,Volkswagen,Touareg R,0.879503,1,1.0
+initial,гибридный кроссовер,compact_metrics,4,91,BMW,XM,0.877084,1,1.0
+initial,гибридный кроссовер,compact_metrics,5,164,Porsche,Panamera Turbo S E-Hybrid Sport Turismo,0.876119,0,1.0
+initial,спортивный переднеприводный хэтчбек,compact_metrics,1,15,Volkswagen,Golf,0.891574,1,0.616434
+initial,спортивный переднеприводный хэтчбек,compact_metrics,2,17,Volkswagen,Golf,0.888237,0,0.616434
+initial,спортивный переднеприводный хэтчбек,compact_metrics,3,58,Audi,S1,0.887043,0,0.616434
+initial,спортивный переднеприводный хэтчбек,compact_metrics,4,16,Volkswagen,Golf,0.88686,1,0.616434
+initial,спортивный переднеприводный хэтчбек,compact_metrics,5,193,Opel,Astra OPC,0.88396,1,0.616434
+initial,электрический седан,compact_metrics,1,55,Audi,e-tron GT,0.856469,1,1.0
+initial,электрический седан,compact_metrics,2,165,Porsche,Taycan Turbo,0.855474,1,1.0
+initial,электрический седан,compact_metrics,3,12,Mercedes-Benz,E-Class,0.85177,0,1.0
+initial,электрический седан,compact_metrics,4,11,Mercedes-Benz,E-Class,0.844741,0,1.0
+initial,электрический седан,compact_metrics,5,10,Mercedes-Benz,E-Class,0.841848,0,1.0
+initial,дизельный седан,compact_metrics,1,12,Mercedes-Benz,E-Class,0.873693,1,0.765361
+initial,дизельный седан,compact_metrics,2,11,Mercedes-Benz,E-Class,0.865761,1,0.765361
+initial,дизельный седан,compact_metrics,3,76,BMW,M5,0.85578,0,0.765361
+initial,дизельный седан,compact_metrics,4,77,BMW,M5,0.854852,0,0.765361
+initial,дизельный седан,compact_metrics,5,3,BMW,3 Series,0.854835,0,0.765361
+initial,купе с двенадцатицилиндровым двигателем,compact_metrics,1,37,Audi,Coupe S2,0.8584,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact_metrics,2,187,Volkswagen,XL1,0.855518,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact_metrics,3,198,BMW,3.0 CSL,0.852059,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact_metrics,4,177,Volkswagen,Phaeton,0.850013,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,compact_metrics,5,169,Volkswagen,Corrado,0.848828,0,0.0
+initial,машина с механической коробкой из восьмидесятых,compact_metrics,1,86,BMW,8 Series,0.877327,1,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact_metrics,2,27,Audi,80 Avant S2,0.849018,0,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact_metrics,3,171,Volkswagen,Golf GTI,0.846759,1,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact_metrics,4,40,Audi,R8 GT,0.841611,0,0.50874
+initial,машина с механической коробкой из восьмидесятых,compact_metrics,5,26,Audi,80 Avant RS2,0.841026,0,0.50874
+initial,гибридный автомобиль 2020-х годов,compact_metrics,1,112,Mercedes-Benz,AMG ONE,0.881404,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact_metrics,2,180,Volkswagen,Touareg R,0.866652,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact_metrics,3,161,Porsche,Cayenne Turbo E-Hybrid,0.864574,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact_metrics,4,79,BMW,M5,0.86405,1,1.0
+initial,гибридный автомобиль 2020-х годов,compact_metrics,5,8,BMW,X3,0.863351,1,1.0
+additional,старое купе с приводом на заднюю ось,compact_metrics,1,188,Opel,Manta,0.849776,1,0.83042
+additional,старое купе с приводом на заднюю ось,compact_metrics,2,86,BMW,8 Series,0.843141,1,0.83042
+additional,старое купе с приводом на заднюю ось,compact_metrics,3,37,Audi,Coupe S2,0.842721,0,0.83042
+additional,старое купе с приводом на заднюю ось,compact_metrics,4,139,Porsche,911 Carrera RS,0.840188,1,0.83042
+additional,старое купе с приводом на заднюю ось,compact_metrics,5,138,Porsche,911 Carrera RS,0.839478,1,0.83042
+additional,семейная машина на электротяге с практичным кузовом,compact_metrics,1,23,Opel,Astra,0.860815,1,0.470365
+additional,семейная машина на электротяге с практичным кузовом,compact_metrics,2,165,Porsche,Taycan Turbo,0.855597,0,0.470365
+additional,семейная машина на электротяге с практичным кузовом,compact_metrics,3,183,Volkswagen,ID.7 GTX,0.855245,0,0.470365
+additional,семейная машина на электротяге с практичным кузовом,compact_metrics,4,21,Opel,Corsa,0.846828,0,0.470365
+additional,семейная машина на электротяге с практичным кузовом,compact_metrics,5,182,Volkswagen,ID. Buzz,0.846026,1,0.470365
+additional,электрический хэтчбек,compact_metrics,1,22,Opel,Astra,0.89065,1,0.765361
+additional,электрический хэтчбек,compact_metrics,2,21,Opel,Corsa,0.874608,1,0.765361
+additional,электрический хэтчбек,compact_metrics,3,186,Volkswagen,up! GTI,0.87331,0,0.765361
+additional,электрический хэтчбек,compact_metrics,4,128,Mercedes-Benz,AMG EQS,0.873133,0,0.765361
+additional,электрический хэтчбек,compact_metrics,5,183,Volkswagen,ID.7 GTX,0.869621,0,0.765361
+additional,бензиновый седан с полным приводом,compact_metrics,1,3,BMW,3 Series,0.883146,1,0.868795
+additional,бензиновый седан с полным приводом,compact_metrics,2,78,BMW,M5,0.877774,1,0.868795
+additional,бензиновый седан с полным приводом,compact_metrics,3,118,Mercedes-Benz,CLS AMG,0.872093,1,0.868795
+additional,бензиновый седан с полным приводом,compact_metrics,4,116,Mercedes-Benz,S-Class Maybach,0.870584,1,0.868795
+additional,бензиновый седан с полным приводом,compact_metrics,5,196,Opel,Vectra OPC,0.868432,0,0.868795
+additional,дизельный универсал,compact_metrics,1,34,Audi,A6 allroad,0.869822,1,1.0
+additional,дизельный универсал,compact_metrics,2,18,Volkswagen,Golf,0.868139,0,1.0
+additional,дизельный универсал,compact_metrics,3,56,Audi,Q7,0.859439,0,1.0
+additional,дизельный универсал,compact_metrics,4,44,Audi,RS 4 Avant,0.856697,0,1.0
+additional,дизельный универсал,compact_metrics,5,32,Audi,A4 Allroad,0.854466,0,1.0
+additional,купе с мотором V12,compact_metrics,1,187,Volkswagen,XL1,0.847193,0,0.0
+additional,купе с мотором V12,compact_metrics,2,122,Mercedes-Benz,SL AMG,0.84706,0,0.0
+additional,купе с мотором V12,compact_metrics,3,110,Mercedes-Benz,G-Class AMG,0.84627,0,0.0
+additional,купе с мотором V12,compact_metrics,4,37,Audi,Coupe S2,0.846042,0,0.0
+additional,купе с мотором V12,compact_metrics,5,109,Mercedes-Benz,S-Class AMG,0.842404,0,0.0
+additional,купе с турбомотором и механикой,compact_metrics,1,198,BMW,3.0 CSL,0.878109,1,0.553146
+additional,купе с турбомотором и механикой,compact_metrics,2,134,Porsche,944 Turbo,0.867756,1,0.553146
+additional,купе с турбомотором и механикой,compact_metrics,3,141,Porsche,911 Turbo,0.864651,0,0.553146
+additional,купе с турбомотором и механикой,compact_metrics,4,142,Porsche,911 Turbo,0.864459,0,0.553146
+additional,купе с турбомотором и механикой,compact_metrics,5,135,Porsche,968 Turbo S,0.864329,0,0.553146
+additional,мощный полноприводный кроссовер,compact_metrics,1,89,BMW,X5 M,0.887256,1,1.0
+additional,мощный полноприводный кроссовер,compact_metrics,2,53,Audi,RS Q8,0.883685,1,1.0
+additional,мощный полноприводный кроссовер,compact_metrics,3,180,Volkswagen,Touareg R,0.882585,1,1.0
+additional,мощный полноприводный кроссовер,compact_metrics,4,90,BMW,X6 M,0.882391,1,1.0
+additional,мощный полноприводный кроссовер,compact_metrics,5,179,Volkswagen,Touareg,0.881743,1,1.0
+additional,открытый заднеприводный родстер,compact_metrics,1,190,Opel,Speedster,0.893684,1,1.0
+additional,открытый заднеприводный родстер,compact_metrics,2,154,Porsche,Speedster,0.882416,1,1.0
+additional,открытый заднеприводный родстер,compact_metrics,3,155,Porsche,Boxster,0.880083,1,1.0
+additional,открытый заднеприводный родстер,compact_metrics,4,157,Porsche,718 Boxster GTS,0.877808,1,1.0
+additional,открытый заднеприводный родстер,compact_metrics,5,83,BMW,Z3,0.874919,1,1.0
+additional,переднеприводная машина из девяностых,compact_metrics,1,24,Audi,100,0.855394,0,0.363318
+additional,переднеприводная машина из девяностых,compact_metrics,2,192,Opel,Kadett,0.840461,0,0.363318
+additional,переднеприводная машина из девяностых,compact_metrics,3,184,Volkswagen,Lupo,0.839448,1,0.363318
+additional,переднеприводная машина из девяностых,compact_metrics,4,36,Audi,Cabriolet,0.838139,1,0.363318
+additional,переднеприводная машина из девяностых,compact_metrics,5,86,BMW,8 Series,0.836365,0,0.363318
+additional,седан с V10,compact_metrics,1,76,BMW,M5,0.843289,1,0.613147
+additional,седан с V10,compact_metrics,2,77,BMW,M5,0.832143,0,0.613147
+additional,седан с V10,compact_metrics,3,116,Mercedes-Benz,S-Class Maybach,0.826824,0,0.613147
+additional,седан с V10,compact_metrics,4,3,BMW,3 Series,0.826267,0,0.613147
+additional,седан с V10,compact_metrics,5,79,BMW,M5,0.824219,0,0.613147
+additional,гибридный седан,compact_metrics,1,79,BMW,M5,0.864641,1,1.0
+additional,гибридный седан,compact_metrics,2,12,Mercedes-Benz,E-Class,0.852093,0,1.0
+additional,гибридный седан,compact_metrics,3,3,BMW,3 Series,0.846496,0,1.0
+additional,гибридный седан,compact_metrics,4,10,Mercedes-Benz,E-Class,0.843779,0,1.0
+additional,гибридный седан,compact_metrics,5,76,BMW,M5,0.841418,0,1.0
+initial,раллийная легенда,natural,1,199,Audi,Sport quattro,0.802545,3,0.876004
+initial,раллийная легенда,natural,2,97,Mercedes-Benz,SL-Class,0.790522,0,0.876004
+initial,раллийная легенда,natural,3,38,Audi,Quattro,0.785781,1,0.876004
+initial,раллийная легенда,natural,4,95,Mercedes-Benz,SLR McLaren,0.783034,0,0.876004
+initial,раллийная легенда,natural,5,138,Porsche,911 Carrera RS,0.782285,0,0.876004
+initial,электрический семейный автомобиль,natural,1,23,Opel,Astra,0.881996,1,0.722727
+initial,электрический семейный автомобиль,natural,2,182,Volkswagen,ID. Buzz,0.873003,1,0.722727
+initial,электрический семейный автомобиль,natural,3,183,Volkswagen,ID.7 GTX,0.866358,1,0.722727
+initial,электрический семейный автомобиль,natural,4,21,Opel,Corsa,0.860948,0,0.722727
+initial,электрический семейный автомобиль,natural,5,165,Porsche,Taycan Turbo,0.859413,0,0.722727
+initial,классическое заднеприводное купе,natural,1,102,Mercedes-Benz,C-Class,0.897228,0,0.0
+initial,классическое заднеприводное купе,natural,2,105,Mercedes-Benz,S-Class,0.897155,0,0.0
+initial,классическое заднеприводное купе,natural,3,107,Mercedes-Benz,S-Class,0.896984,0,0.0
+initial,классическое заднеприводное купе,natural,4,103,Mercedes-Benz,S-Class,0.896251,0,0.0
+initial,классическое заднеприводное купе,natural,5,106,Mercedes-Benz,S-Class,0.892821,0,0.0
+initial,небольшая машина для ежедневных поездок по городу,natural,1,21,Opel,Corsa,0.858343,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural,2,19,Opel,Corsa,0.851194,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural,3,186,Volkswagen,up! GTI,0.848809,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural,4,20,Opel,Corsa,0.84841,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural,5,28,Audi,A1 Quattro,0.84728,1,1.0
+initial,большой комфортный седан для дальних поездок,natural,1,11,Mercedes-Benz,E-Class,0.850358,1,0.722727
+initial,большой комфортный седан для дальних поездок,natural,2,12,Mercedes-Benz,E-Class,0.845127,1,0.722727
+initial,большой комфортный седан для дальних поездок,natural,3,10,Mercedes-Benz,E-Class,0.843228,1,0.722727
+initial,большой комфортный седан для дальних поездок,natural,4,102,Mercedes-Benz,C-Class,0.83717,0,0.722727
+initial,большой комфортный седан для дальних поездок,natural,5,3,BMW,3 Series,0.836564,0,0.722727
+initial,спорткар с десятицилиндровым мотором V10,natural,1,130,Porsche,Carrera GT,0.856582,1,0.850345
+initial,спорткар с десятицилиндровым мотором V10,natural,2,95,Mercedes-Benz,SLR McLaren,0.850669,0,0.850345
+initial,спорткар с десятицилиндровым мотором V10,natural,3,96,Mercedes-Benz,SLS AMG,0.846705,0,0.850345
+initial,спорткар с десятицилиндровым мотором V10,natural,4,180,Volkswagen,Touareg R,0.8416,0,0.850345
+initial,спорткар с десятицилиндровым мотором V10,natural,5,40,Audi,R8 GT,0.840083,1,0.850345
+initial,полноприводный бензиновый универсал,natural,1,18,Volkswagen,Golf,0.91022,1,1.0
+initial,полноприводный бензиновый универсал,natural,2,32,Audi,A4 Allroad,0.896497,1,1.0
+initial,полноприводный бензиновый универсал,natural,3,44,Audi,RS 4 Avant,0.892862,1,1.0
+initial,полноприводный бензиновый универсал,natural,4,26,Audi,80 Avant RS2,0.892516,1,1.0
+initial,полноприводный бензиновый универсал,natural,5,124,Mercedes-Benz,AMG C-Class,0.892146,1,1.0
+initial,родстер с ручным переключением передач,natural,1,190,Opel,Speedster,0.863945,1,0.853932
+initial,родстер с ручным переключением передач,natural,2,157,Porsche,718 Boxster GTS,0.85588,1,0.853932
+initial,родстер с ручным переключением передач,natural,3,154,Porsche,Speedster,0.854035,1,0.853932
+initial,родстер с ручным переключением передач,natural,4,155,Porsche,Boxster,0.851206,0,0.853932
+initial,родстер с ручным переключением передач,natural,5,82,BMW,Z1,0.847158,1,0.853932
+initial,гибридный кроссовер,natural,1,8,BMW,X3,0.901341,1,1.0
+initial,гибридный кроссовер,natural,2,161,Porsche,Cayenne Turbo E-Hybrid,0.898101,1,1.0
+initial,гибридный кроссовер,natural,3,180,Volkswagen,Touareg R,0.894988,1,1.0
+initial,гибридный кроссовер,natural,4,91,BMW,XM,0.892722,1,1.0
+initial,гибридный кроссовер,natural,5,6,BMW,X3,0.883406,0,1.0
+initial,спортивный переднеприводный хэтчбек,natural,1,16,Volkswagen,Golf,0.904498,1,0.868795
+initial,спортивный переднеприводный хэтчбек,natural,2,15,Volkswagen,Golf,0.904475,1,0.868795
+initial,спортивный переднеприводный хэтчбек,natural,3,194,Opel,Corsa OPC,0.897505,1,0.868795
+initial,спортивный переднеприводный хэтчбек,natural,4,193,Opel,Astra OPC,0.89738,1,0.868795
+initial,спортивный переднеприводный хэтчбек,natural,5,58,Audi,S1,0.897133,0,0.868795
+initial,электрический седан,natural,1,165,Porsche,Taycan Turbo,0.882632,1,1.0
+initial,электрический седан,natural,2,55,Audi,e-tron GT,0.879672,1,1.0
+initial,электрический седан,natural,3,12,Mercedes-Benz,E-Class,0.865558,0,1.0
+initial,электрический седан,natural,4,11,Mercedes-Benz,E-Class,0.863083,0,1.0
+initial,электрический седан,natural,5,98,Mercedes-Benz,E-Class,0.861193,0,1.0
+initial,дизельный седан,natural,1,12,Mercedes-Benz,E-Class,0.888154,1,1.0
+initial,дизельный седан,natural,2,11,Mercedes-Benz,E-Class,0.883516,1,1.0
+initial,дизельный седан,natural,3,100,Mercedes-Benz,E-Class,0.865688,1,1.0
+initial,дизельный седан,natural,4,76,BMW,M5,0.86503,0,1.0
+initial,дизельный седан,natural,5,177,Volkswagen,Phaeton,0.864513,0,1.0
+initial,купе с двенадцатицилиндровым двигателем,natural,1,198,BMW,3.0 CSL,0.858783,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural,2,169,Volkswagen,Corrado,0.858374,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural,3,177,Volkswagen,Phaeton,0.857136,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural,4,37,Audi,Coupe S2,0.85612,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural,5,187,Volkswagen,XL1,0.853606,0,0.0
+initial,машина с механической коробкой из восьмидесятых,natural,1,86,BMW,8 Series,0.87639,1,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural,2,96,Mercedes-Benz,SLS AMG,0.849256,0,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural,3,81,BMW,M8,0.848891,0,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural,4,39,Audi,R8,0.847483,0,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural,5,40,Audi,R8 GT,0.847281,0,0.33916
+initial,гибридный автомобиль 2020-х годов,natural,1,180,Volkswagen,Touareg R,0.882963,1,1.0
+initial,гибридный автомобиль 2020-х годов,natural,2,112,Mercedes-Benz,AMG ONE,0.879919,1,1.0
+initial,гибридный автомобиль 2020-х годов,natural,3,8,BMW,X3,0.876572,1,1.0
+initial,гибридный автомобиль 2020-х годов,natural,4,161,Porsche,Cayenne Turbo E-Hybrid,0.868368,1,1.0
+initial,гибридный автомобиль 2020-х годов,natural,5,79,BMW,M5,0.865628,1,1.0
+additional,старое купе с приводом на заднюю ось,natural,1,188,Opel,Manta,0.857788,1,0.722727
+additional,старое купе с приводом на заднюю ось,natural,2,86,BMW,8 Series,0.857256,1,0.722727
+additional,старое купе с приводом на заднюю ось,natural,3,97,Mercedes-Benz,SL-Class,0.856988,1,0.722727
+additional,старое купе с приводом на заднюю ось,natural,4,38,Audi,Quattro,0.856745,0,0.722727
+additional,старое купе с приводом на заднюю ось,natural,5,24,Audi,100,0.854418,0,0.722727
+additional,семейная машина на электротяге с практичным кузовом,natural,1,165,Porsche,Taycan Turbo,0.852389,0,0.514771
+additional,семейная машина на электротяге с практичным кузовом,natural,2,23,Opel,Astra,0.849047,1,0.514771
+additional,семейная машина на электротяге с практичным кузовом,natural,3,182,Volkswagen,ID. Buzz,0.848872,1,0.514771
+additional,семейная машина на электротяге с практичным кузовом,natural,4,183,Volkswagen,ID.7 GTX,0.846155,0,0.514771
+additional,семейная машина на электротяге с практичным кузовом,natural,5,166,Porsche,Taycan Cross Turismo,0.843881,1,0.514771
+additional,электрический хэтчбек,natural,1,22,Opel,Astra,0.896931,1,1.0
+additional,электрический хэтчбек,natural,2,21,Opel,Corsa,0.894938,1,1.0
+additional,электрический хэтчбек,natural,3,88,BMW,i3,0.881509,1,1.0
+additional,электрический хэтчбек,natural,4,128,Mercedes-Benz,AMG EQS,0.881115,0,1.0
+additional,электрический хэтчбек,natural,5,186,Volkswagen,up! GTI,0.880373,0,1.0
+additional,бензиновый седан с полным приводом,natural,1,3,BMW,3 Series,0.89973,1,0.853932
+additional,бензиновый седан с полным приводом,natural,2,78,BMW,M5,0.893034,1,0.853932
+additional,бензиновый седан с полным приводом,natural,3,116,Mercedes-Benz,S-Class Maybach,0.892701,1,0.853932
+additional,бензиновый седан с полным приводом,natural,4,12,Mercedes-Benz,E-Class,0.888289,0,0.853932
+additional,бензиновый седан с полным приводом,natural,5,177,Volkswagen,Phaeton,0.887986,1,0.853932
+additional,дизельный универсал,natural,1,34,Audi,A6 allroad,0.875413,1,1.0
+additional,дизельный универсал,natural,2,18,Volkswagen,Golf,0.869098,0,1.0
+additional,дизельный универсал,natural,3,32,Audi,A4 Allroad,0.863836,0,1.0
+additional,дизельный универсал,natural,4,44,Audi,RS 4 Avant,0.86202,0,1.0
+additional,дизельный универсал,natural,5,43,Audi,RS 4 Avant,0.861517,0,1.0
+additional,купе с мотором V12,natural,1,122,Mercedes-Benz,SL AMG,0.853751,0,0.0
+additional,купе с мотором V12,natural,2,169,Volkswagen,Corrado,0.848992,0,0.0
+additional,купе с мотором V12,natural,3,110,Mercedes-Benz,G-Class AMG,0.848969,0,0.0
+additional,купе с мотором V12,natural,4,187,Volkswagen,XL1,0.847838,0,0.0
+additional,купе с мотором V12,natural,5,66,BMW,M3,0.846276,0,0.0
+additional,купе с турбомотором и механикой,natural,1,198,BMW,3.0 CSL,0.876879,1,0.470365
+additional,купе с турбомотором и механикой,natural,2,141,Porsche,911 Turbo,0.868695,0,0.470365
+additional,купе с турбомотором и механикой,natural,3,142,Porsche,911 Turbo,0.866858,0,0.470365
+additional,купе с турбомотором и механикой,natural,4,135,Porsche,968 Turbo S,0.866699,0,0.470365
+additional,купе с турбомотором и механикой,natural,5,134,Porsche,944 Turbo,0.865421,1,0.470365
+additional,мощный полноприводный кроссовер,natural,1,89,BMW,X5 M,0.894323,1,1.0
+additional,мощный полноприводный кроссовер,natural,2,53,Audi,RS Q8,0.889662,1,1.0
+additional,мощный полноприводный кроссовер,natural,3,91,BMW,XM,0.887131,1,1.0
+additional,мощный полноприводный кроссовер,natural,4,180,Volkswagen,Touareg R,0.886499,1,1.0
+additional,мощный полноприводный кроссовер,natural,5,90,BMW,X6 M,0.886495,1,1.0
+additional,открытый заднеприводный родстер,natural,1,157,Porsche,718 Boxster GTS,0.897471,1,1.0
+additional,открытый заднеприводный родстер,natural,2,190,Opel,Speedster,0.897434,1,1.0
+additional,открытый заднеприводный родстер,natural,3,155,Porsche,Boxster,0.896637,1,1.0
+additional,открытый заднеприводный родстер,natural,4,154,Porsche,Speedster,0.893508,1,1.0
+additional,открытый заднеприводный родстер,natural,5,82,BMW,Z1,0.893496,1,1.0
+additional,переднеприводная машина из девяностых,natural,1,24,Audi,100,0.861321,0,0.397322
+additional,переднеприводная машина из девяностых,natural,2,36,Audi,Cabriolet,0.853511,1,0.397322
+additional,переднеприводная машина из девяностых,natural,3,192,Opel,Kadett,0.85154,0,0.397322
+additional,переднеприводная машина из девяностых,natural,4,168,Volkswagen,Beetle,0.848727,0,0.397322
+additional,переднеприводная машина из девяностых,natural,5,184,Volkswagen,Lupo,0.847981,1,0.397322
+additional,седан с V10,natural,1,76,BMW,M5,0.845051,1,0.613147
+additional,седан с V10,natural,2,116,Mercedes-Benz,S-Class Maybach,0.842873,0,0.613147
+additional,седан с V10,natural,3,77,BMW,M5,0.837566,0,0.613147
+additional,седан с V10,natural,4,106,Mercedes-Benz,S-Class,0.835421,0,0.613147
+additional,седан с V10,natural,5,109,Mercedes-Benz,S-Class AMG,0.835313,0,0.613147
+additional,гибридный седан,natural,1,79,BMW,M5,0.878073,1,1.0
+additional,гибридный седан,natural,2,12,Mercedes-Benz,E-Class,0.872243,0,1.0
+additional,гибридный седан,natural,3,10,Mercedes-Benz,E-Class,0.868071,0,1.0
+additional,гибридный седан,natural,4,165,Porsche,Taycan Turbo,0.855662,0,1.0
+additional,гибридный седан,natural,5,3,BMW,3 Series,0.855144,0,1.0
+initial,раллийная легенда,natural_metrics,1,199,Audi,Sport quattro,0.798289,3,0.867907
+initial,раллийная легенда,natural_metrics,2,97,Mercedes-Benz,SL-Class,0.788223,0,0.867907
+initial,раллийная легенда,natural_metrics,3,95,Mercedes-Benz,SLR McLaren,0.781705,0,0.867907
+initial,раллийная легенда,natural_metrics,4,38,Audi,Quattro,0.778653,1,0.867907
+initial,раллийная легенда,natural_metrics,5,138,Porsche,911 Carrera RS,0.77822,0,0.867907
+initial,электрический семейный автомобиль,natural_metrics,1,23,Opel,Astra,0.879315,1,0.868795
+initial,электрический семейный автомобиль,natural_metrics,2,182,Volkswagen,ID. Buzz,0.862057,1,0.868795
+initial,электрический семейный автомобиль,natural_metrics,3,183,Volkswagen,ID.7 GTX,0.861088,1,0.868795
+initial,электрический семейный автомобиль,natural_metrics,4,128,Mercedes-Benz,AMG EQS,0.854509,1,0.868795
+initial,электрический семейный автомобиль,natural_metrics,5,21,Opel,Corsa,0.853283,0,0.868795
+initial,классическое заднеприводное купе,natural_metrics,1,152,Porsche,911 Sport Classic,0.890599,0,0.131205
+initial,классическое заднеприводное купе,natural_metrics,2,105,Mercedes-Benz,S-Class,0.888748,0,0.131205
+initial,классическое заднеприводное купе,natural_metrics,3,107,Mercedes-Benz,S-Class,0.888165,0,0.131205
+initial,классическое заднеприводное купе,natural_metrics,4,103,Mercedes-Benz,S-Class,0.886789,0,0.131205
+initial,классическое заднеприводное купе,natural_metrics,5,97,Mercedes-Benz,SL-Class,0.886595,1,0.131205
+initial,небольшая машина для ежедневных поездок по городу,natural_metrics,1,21,Opel,Corsa,0.851478,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural_metrics,2,20,Opel,Corsa,0.846874,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural_metrics,3,186,Volkswagen,up! GTI,0.845326,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural_metrics,4,88,BMW,i3,0.84128,1,1.0
+initial,небольшая машина для ежедневных поездок по городу,natural_metrics,5,19,Opel,Corsa,0.84101,1,1.0
+initial,большой комфортный седан для дальних поездок,natural_metrics,1,11,Mercedes-Benz,E-Class,0.846129,1,0.853932
+initial,большой комфортный седан для дальних поездок,natural_metrics,2,12,Mercedes-Benz,E-Class,0.84267,1,0.853932
+initial,большой комфортный седан для дальних поездок,natural_metrics,3,10,Mercedes-Benz,E-Class,0.841174,1,0.853932
+initial,большой комфортный седан для дальних поездок,natural_metrics,4,102,Mercedes-Benz,C-Class,0.837621,0,0.853932
+initial,большой комфортный седан для дальних поездок,natural_metrics,5,92,BMW,7 Series,0.835559,1,0.853932
+initial,спорткар с десятицилиндровым мотором V10,natural_metrics,1,130,Porsche,Carrera GT,0.851278,1,0.613147
+initial,спорткар с десятицилиндровым мотором V10,natural_metrics,2,95,Mercedes-Benz,SLR McLaren,0.851007,0,0.613147
+initial,спорткар с десятицилиндровым мотором V10,natural_metrics,3,96,Mercedes-Benz,SLS AMG,0.845954,0,0.613147
+initial,спорткар с десятицилиндровым мотором V10,natural_metrics,4,180,Volkswagen,Touareg R,0.842381,0,0.613147
+initial,спорткар с десятицилиндровым мотором V10,natural_metrics,5,16,Volkswagen,Golf,0.839925,0,0.613147
+initial,полноприводный бензиновый универсал,natural_metrics,1,18,Volkswagen,Golf,0.907515,1,1.0
+initial,полноприводный бензиновый универсал,natural_metrics,2,32,Audi,A4 Allroad,0.892383,1,1.0
+initial,полноприводный бензиновый универсал,natural_metrics,3,44,Audi,RS 4 Avant,0.88857,1,1.0
+initial,полноприводный бензиновый универсал,natural_metrics,4,26,Audi,80 Avant RS2,0.888153,1,1.0
+initial,полноприводный бензиновый универсал,natural_metrics,5,124,Mercedes-Benz,AMG C-Class,0.886985,1,1.0
+initial,родстер с ручным переключением передач,natural_metrics,1,190,Opel,Speedster,0.861044,1,0.853932
+initial,родстер с ручным переключением передач,natural_metrics,2,157,Porsche,718 Boxster GTS,0.852322,1,0.853932
+initial,родстер с ручным переключением передач,natural_metrics,3,154,Porsche,Speedster,0.848992,1,0.853932
+initial,родстер с ручным переключением передач,natural_metrics,4,155,Porsche,Boxster,0.848569,0,0.853932
+initial,родстер с ручным переключением передач,natural_metrics,5,82,BMW,Z1,0.839712,1,0.853932
+initial,гибридный кроссовер,natural_metrics,1,8,BMW,X3,0.89092,1,1.0
+initial,гибридный кроссовер,natural_metrics,2,161,Porsche,Cayenne Turbo E-Hybrid,0.890044,1,1.0
+initial,гибридный кроссовер,natural_metrics,3,180,Volkswagen,Touareg R,0.883532,1,1.0
+initial,гибридный кроссовер,natural_metrics,4,91,BMW,XM,0.882158,1,1.0
+initial,гибридный кроссовер,natural_metrics,5,164,Porsche,Panamera Turbo S E-Hybrid Sport Turismo,0.870172,0,1.0
+initial,спортивный переднеприводный хэтчбек,natural_metrics,1,16,Volkswagen,Golf,0.898131,1,0.684352
+initial,спортивный переднеприводный хэтчбек,natural_metrics,2,15,Volkswagen,Golf,0.896777,1,0.684352
+initial,спортивный переднеприводный хэтчбек,natural_metrics,3,186,Volkswagen,up! GTI,0.891612,0,0.684352
+initial,спортивный переднеприводный хэтчбек,natural_metrics,4,58,Audi,S1,0.891246,0,0.684352
+initial,спортивный переднеприводный хэтчбек,natural_metrics,5,185,Volkswagen,Polo GTI,0.890929,1,0.684352
+initial,электрический седан,natural_metrics,1,55,Audi,e-tron GT,0.87391,1,1.0
+initial,электрический седан,natural_metrics,2,165,Porsche,Taycan Turbo,0.871933,1,1.0
+initial,электрический седан,natural_metrics,3,12,Mercedes-Benz,E-Class,0.862779,0,1.0
+initial,электрический седан,natural_metrics,4,11,Mercedes-Benz,E-Class,0.859066,0,1.0
+initial,электрический седан,natural_metrics,5,98,Mercedes-Benz,E-Class,0.859037,0,1.0
+initial,дизельный седан,natural_metrics,1,12,Mercedes-Benz,E-Class,0.885438,1,0.967468
+initial,дизельный седан,natural_metrics,2,11,Mercedes-Benz,E-Class,0.880682,1,0.967468
+initial,дизельный седан,natural_metrics,3,177,Volkswagen,Phaeton,0.862053,0,0.967468
+initial,дизельный седан,natural_metrics,4,100,Mercedes-Benz,E-Class,0.861071,1,0.967468
+initial,дизельный седан,natural_metrics,5,31,Audi,A4 DTM Edition,0.860472,0,0.967468
+initial,купе с двенадцатицилиндровым двигателем,natural_metrics,1,37,Audi,Coupe S2,0.859498,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural_metrics,2,187,Volkswagen,XL1,0.858341,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural_metrics,3,169,Volkswagen,Corrado,0.857732,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural_metrics,4,198,BMW,3.0 CSL,0.854085,0,0.0
+initial,купе с двенадцатицилиндровым двигателем,natural_metrics,5,177,Volkswagen,Phaeton,0.853227,0,0.0
+initial,машина с механической коробкой из восьмидесятых,natural_metrics,1,86,BMW,8 Series,0.87384,1,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural_metrics,2,96,Mercedes-Benz,SLS AMG,0.844221,0,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural_metrics,3,81,BMW,M8,0.842375,0,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural_metrics,4,27,Audi,80 Avant S2,0.841886,0,0.33916
+initial,машина с механической коробкой из восьмидесятых,natural_metrics,5,40,Audi,R8 GT,0.841392,0,0.33916
+initial,гибридный автомобиль 2020-х годов,natural_metrics,1,112,Mercedes-Benz,AMG ONE,0.877143,1,0.868795
+initial,гибридный автомобиль 2020-х годов,natural_metrics,2,180,Volkswagen,Touareg R,0.87642,1,0.868795
+initial,гибридный автомобиль 2020-х годов,natural_metrics,3,8,BMW,X3,0.86405,1,0.868795
+initial,гибридный автомобиль 2020-х годов,natural_metrics,4,161,Porsche,Cayenne Turbo E-Hybrid,0.862938,1,0.868795
+initial,гибридный автомобиль 2020-х годов,natural_metrics,5,113,Mercedes-Benz,AMG GT,0.86028,0,0.868795
+additional,старое купе с приводом на заднюю ось,natural_metrics,1,188,Opel,Manta,0.856161,1,0.853932
+additional,старое купе с приводом на заднюю ось,natural_metrics,2,97,Mercedes-Benz,SL-Class,0.848786,1,0.853932
+additional,старое купе с приводом на заднюю ось,natural_metrics,3,86,BMW,8 Series,0.848701,1,0.853932
+additional,старое купе с приводом на заднюю ось,natural_metrics,4,152,Porsche,911 Sport Classic,0.845921,0,0.853932
+additional,старое купе с приводом на заднюю ось,natural_metrics,5,139,Porsche,911 Carrera RS,0.845901,1,0.853932
+additional,семейная машина на электротяге с практичным кузовом,natural_metrics,1,165,Porsche,Taycan Turbo,0.851909,0,0.49126
+additional,семейная машина на электротяге с практичным кузовом,natural_metrics,2,23,Opel,Astra,0.851066,1,0.49126
+additional,семейная машина на электротяге с практичным кузовом,natural_metrics,3,183,Volkswagen,ID.7 GTX,0.848429,0,0.49126
+additional,семейная машина на электротяге с практичным кузовом,natural_metrics,4,182,Volkswagen,ID. Buzz,0.846282,1,0.49126
+additional,семейная машина на электротяге с практичным кузовом,natural_metrics,5,166,Porsche,Taycan Cross Turismo,0.844112,1,0.49126
+additional,электрический хэтчбек,natural_metrics,1,22,Opel,Astra,0.893096,1,0.946902
+additional,электрический хэтчбек,natural_metrics,2,21,Opel,Corsa,0.886917,1,0.946902
+additional,электрический хэтчбек,natural_metrics,3,186,Volkswagen,up! GTI,0.879497,0,0.946902
+additional,электрический хэтчбек,natural_metrics,4,128,Mercedes-Benz,AMG EQS,0.878505,0,0.946902
+additional,электрический хэтчбек,natural_metrics,5,88,BMW,i3,0.877174,1,0.946902
+additional,бензиновый седан с полным приводом,natural_metrics,1,3,BMW,3 Series,0.894326,1,0.722727
+additional,бензиновый седан с полным приводом,natural_metrics,2,78,BMW,M5,0.886868,1,0.722727
+additional,бензиновый седан с полным приводом,natural_metrics,3,116,Mercedes-Benz,S-Class Maybach,0.885799,1,0.722727
+additional,бензиновый седан с полным приводом,natural_metrics,4,106,Mercedes-Benz,S-Class,0.883656,0,0.722727
+additional,бензиновый седан с полным приводом,natural_metrics,5,105,Mercedes-Benz,S-Class,0.883598,0,0.722727
+additional,дизельный универсал,natural_metrics,1,34,Audi,A6 allroad,0.8735,1,1.0
+additional,дизельный универсал,natural_metrics,2,18,Volkswagen,Golf,0.870133,0,1.0
+additional,дизельный универсал,natural_metrics,3,32,Audi,A4 Allroad,0.862201,0,1.0
+additional,дизельный универсал,natural_metrics,4,43,Audi,RS 4 Avant,0.859789,0,1.0
+additional,дизельный универсал,natural_metrics,5,44,Audi,RS 4 Avant,0.859438,0,1.0
+additional,купе с мотором V12,natural_metrics,1,187,Volkswagen,XL1,0.850148,0,0.0
+additional,купе с мотором V12,natural_metrics,2,122,Mercedes-Benz,SL AMG,0.8487,0,0.0
+additional,купе с мотором V12,natural_metrics,3,169,Volkswagen,Corrado,0.846902,0,0.0
+additional,купе с мотором V12,natural_metrics,4,37,Audi,Coupe S2,0.846125,0,0.0
+additional,купе с мотором V12,natural_metrics,5,110,Mercedes-Benz,G-Class AMG,0.845467,0,0.0
+additional,купе с турбомотором и механикой,natural_metrics,1,198,BMW,3.0 CSL,0.871571,1,0.485229
+additional,купе с турбомотором и механикой,natural_metrics,2,141,Porsche,911 Turbo,0.867757,0,0.485229
+additional,купе с турбомотором и механикой,natural_metrics,3,135,Porsche,968 Turbo S,0.865156,0,0.485229
+additional,купе с турбомотором и механикой,natural_metrics,4,134,Porsche,944 Turbo,0.86465,1,0.485229
+additional,купе с турбомотором и механикой,natural_metrics,5,140,Porsche,911 Turbo,0.864354,0,0.485229
+additional,мощный полноприводный кроссовер,natural_metrics,1,89,BMW,X5 M,0.888876,1,1.0
+additional,мощный полноприводный кроссовер,natural_metrics,2,180,Volkswagen,Touareg R,0.886372,1,1.0
+additional,мощный полноприводный кроссовер,natural_metrics,3,53,Audi,RS Q8,0.885527,1,1.0
+additional,мощный полноприводный кроссовер,natural_metrics,4,179,Volkswagen,Touareg,0.884015,1,1.0
+additional,мощный полноприводный кроссовер,natural_metrics,5,91,BMW,XM,0.883858,1,1.0
+additional,открытый заднеприводный родстер,natural_metrics,1,190,Opel,Speedster,0.896404,1,1.0
+additional,открытый заднеприводный родстер,natural_metrics,2,155,Porsche,Boxster,0.888136,1,1.0
+additional,открытый заднеприводный родстер,natural_metrics,3,157,Porsche,718 Boxster GTS,0.88803,1,1.0
+additional,открытый заднеприводный родстер,natural_metrics,4,83,BMW,Z3,0.883876,1,1.0
+additional,открытый заднеприводный родстер,natural_metrics,5,82,BMW,Z1,0.883418,1,1.0
+additional,переднеприводная машина из девяностых,natural_metrics,1,24,Audi,100,0.849563,0,0.363318
+additional,переднеприводная машина из девяностых,natural_metrics,2,192,Opel,Kadett,0.844105,0,0.363318
+additional,переднеприводная машина из девяностых,natural_metrics,3,36,Audi,Cabriolet,0.842025,1,0.363318
+additional,переднеприводная машина из девяностых,natural_metrics,4,184,Volkswagen,Lupo,0.840511,1,0.363318
+additional,переднеприводная машина из девяностых,natural_metrics,5,168,Volkswagen,Beetle,0.837551,0,0.363318
+additional,седан с V10,natural_metrics,1,76,BMW,M5,0.843718,1,0.613147
+additional,седан с V10,natural_metrics,2,116,Mercedes-Benz,S-Class Maybach,0.839976,0,0.613147
+additional,седан с V10,natural_metrics,3,105,Mercedes-Benz,S-Class,0.836618,0,0.613147
+additional,седан с V10,natural_metrics,4,106,Mercedes-Benz,S-Class,0.835709,0,0.613147
+additional,седан с V10,natural_metrics,5,77,BMW,M5,0.832743,0,0.613147
+additional,гибридный седан,natural_metrics,1,79,BMW,M5,0.864376,1,1.0
+additional,гибридный седан,natural_metrics,2,12,Mercedes-Benz,E-Class,0.859207,0,1.0
+additional,гибридный седан,natural_metrics,3,10,Mercedes-Benz,E-Class,0.853675,0,1.0
+additional,гибридный седан,natural_metrics,4,103,Mercedes-Benz,S-Class,0.852718,0,1.0
+additional,гибридный седан,natural_metrics,5,3,BMW,3 Series,0.850014,0,1.0
