@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AUTOBAHN — смысловой поиск автомобилей</title>
+<title>AUTOBAHN - смысловой поиск автомобилей</title>
 <link rel="stylesheet" href="/static/style.css">
 <script src="/static/app.js" defer></script>
 </head>
@@ -43,8 +43,8 @@
           <label>Привод<select name="drive" id="drive"><option value="">Любой</option></select></label>
           <label>Мощность, л.с.</label><div class="range"><input name="min_hp" id="min_hp" aria-label="Мощность от" type="number" min="1" max="3000" placeholder="От"><input name="max_hp" id="max_hp" aria-label="Мощность до" type="number" min="1" max="3000" placeholder="До"></div>
           <label>Максимальная скорость, км/ч<input name="min_speed" type="number" min="50" max="500" placeholder="Не ниже"></label>
-          <label>Разгон 0–100, с<input name="max_accel" type="number" min="0.1" max="100" step="0.1" placeholder="Не больше"></label>
-          <label>Разгон 0–200, с<input name="max_accel200" type="number" min="0.1" max="300" step="0.1" placeholder="Не больше"></label>
+          <label>Разгон 0-100, с<input name="max_accel" type="number" min="0.1" max="100" step="0.1" placeholder="Не больше"></label>
+          <label>Разгон 0-200, с<input name="max_accel200" type="number" min="0.1" max="300" step="0.1" placeholder="Не больше"></label>
           <label>Год начала выпуска</label><div class="range"><input name="year_from" id="year_from" aria-label="Год от" type="number" min="1880" max="2100" placeholder="От"><input name="year_to" id="year_to" aria-label="Год до" type="number" min="1880" max="2100" placeholder="До"></div>
           <div class="divider"></div>
           <label>Алгоритм<select name="mode" id="mode"><option value="hnsw">HNSW · приближённый</option><option value="exact">Точный поиск</option><option value="auto">Автовыбор PostgreSQL</option></select></label>
@@ -52,8 +52,8 @@
           <button type="submit" class="secondary wide">Применить фильтры</button>
         </aside>
         <section class="results" aria-labelledby="results-title">
-          <div class="results-header"><div><h2 id="results-title">Каталог автомобилей</h2><p id="results-subtitle" aria-live="polite">Загрузка каталога…</p></div><label class="sort-label">Сортировка <select id="sort"><option value="default">По мощности</option><option value="power">Мощность ↓</option><option value="speed">Макс. скорость ↓</option><option value="accel100">0–100 км/ч ↑</option><option value="accel200">0–200 км/ч ↑</option><option value="new">Новые ↓</option><option value="old">Старые ↑</option><option value="alphabet">По названию</option></select></label></div>
-          <div hidden id="telemetry" class="telemetry"><div><span>Алгоритм</span><strong id="actual-mode">—</strong></div><div><span>Эмбеддинг</span><strong id="embedding-time">—</strong></div><div><span>Запрос БД</span><strong id="db-time">—</strong></div><button type="button" class="text-btn" id="compare">Сравнить методы ↗</button></div>
+          <div class="results-header"><div><h2 id="results-title">Каталог автомобилей</h2><p id="results-subtitle" aria-live="polite">Загрузка каталога…</p></div><label class="sort-label">Сортировка <select id="sort"><option value="default">По мощности</option><option value="power">Мощность ↓</option><option value="speed">Макс. скорость ↓</option><option value="accel100">0-100 км/ч ↑</option><option value="accel200">0-200 км/ч ↑</option><option value="new">Новые ↓</option><option value="old">Старые ↑</option><option value="alphabet">По названию</option></select></label></div>
+          <div hidden id="telemetry" class="telemetry"><div><span>Алгоритм</span><strong id="actual-mode">-</strong></div><div><span>Эмбеддинг</span><strong id="embedding-time">-</strong></div><div><span>Запрос БД</span><strong id="db-time">-</strong></div><button type="button" class="text-btn" id="compare">Сравнить методы ↗</button></div>
           <div id="applied-filters" class="conditions" hidden></div><div id="comparison" class="comparison" hidden></div>
           <div id="error" class="error" role="alert" hidden></div>
           <div id="cards" class="cards" aria-live="polite"></div>
